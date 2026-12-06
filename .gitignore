@@ -1,0 +1,33 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+apis.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+.venv-*/
+.venv*/
+
+# Generated vector database
+vector_db/
+
+# IDE settings
+.vscode/
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
