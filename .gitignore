@@ -1,33 +1,38 @@
-# Environment variables and API keys
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# API credentials
 apis.txt
+secrets.json
+credentials.json
 
 # Python cache
 __pycache__/
 *.py[cod]
 
 # Virtual environments
-env/
 venv/
+env/
 .venv/
 .venv-*/
-.venv*/
 
-# Generated vector database
+# Vector databases
 vector_db/
+faiss_index/
 
-# IDE settings
+# IDE
 .vscode/
+.idea/
 
-# Testing cache
-.pytest_cache/
-.coverage
-
-# Log files
-*.log
-
-# Operating system files
+# Operating system
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
